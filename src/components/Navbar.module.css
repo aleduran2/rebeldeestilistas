@@ -1,0 +1,81 @@
+.header {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  transition: background var(--dur) var(--ease), border-color var(--dur) var(--ease);
+  border-bottom: 1px solid transparent;
+}
+.scrolled {
+  background: rgba(10,10,10,0.96);
+  backdrop-filter: blur(16px);
+  border-bottom-color: var(--border);
+}
+.inner {
+  display: flex; align-items: center; justify-content: space-between;
+  height: 76px; gap: 2rem;
+}
+.logo {
+  display: flex; align-items: center; gap: 0; flex-shrink: 0;
+  letter-spacing: 0.12em; text-decoration: none;
+}
+.logoR {
+  font-family: var(--font-display); font-size: 1.6rem; font-weight: 700;
+  color: var(--gold); line-height: 1;
+}
+.logoFull {
+  font-family: var(--font-display); font-size: 1.2rem; font-weight: 600;
+  color: var(--white); letter-spacing: 0.18em; line-height: 1;
+  margin-right: 0.6rem;
+}
+.logoDivider {
+  width: 1px; height: 18px; background: var(--border-2); margin-inline: 0.7rem;
+}
+.logoSub {
+  font-family: var(--font-body); font-size: 0.6rem; font-weight: 500;
+  letter-spacing: 0.22em; color: var(--gray-400); text-transform: uppercase;
+}
+.links { display: flex; gap: 0; list-style: none; }
+.link {
+  font-size: 0.78rem; font-weight: 400; letter-spacing: 0.1em;
+  text-transform: uppercase; color: var(--gray-400);
+  padding: 0.4rem 0.9rem; transition: color var(--dur) var(--ease);
+}
+.link:hover { color: var(--white); }
+.cta {
+  font-size: 0.72rem; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--black); background: var(--gold);
+  padding: 0.6rem 1.4rem; border-radius: 1px;
+  transition: background var(--dur) var(--ease), transform var(--dur) var(--ease);
+  white-space: nowrap; flex-shrink: 0;
+}
+.cta:hover { background: var(--gold-lt); transform: translateY(-1px); }
+.burger {
+  display: none; flex-direction: column; gap: 5px;
+  padding: 5px; background: none; border: none;
+}
+.bl {
+  display: block; width: 20px; height: 1px; background: var(--white);
+  transition: transform var(--dur) var(--ease), opacity var(--dur) var(--ease);
+}
+.mobile {
+  display: none; background: var(--black-2);
+  border-top: 1px solid var(--border);
+  max-height: 0; overflow: hidden;
+  transition: max-height 320ms var(--ease);
+}
+.mobileOpen { max-height: 420px; }
+.mobileLink {
+  display: block; padding: 1rem 1.5rem; font-size: 0.85rem;
+  font-weight: 400; letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--gray-400); border-bottom: 1px solid var(--border);
+  transition: color var(--dur) var(--ease);
+}
+.mobileLink:hover { color: var(--white); }
+.mobileCta {
+  display: block; padding: 1rem 1.5rem; font-size: 0.82rem;
+  font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--gold); border-bottom: 1px solid var(--border);
+}
+@media (max-width: 860px) {
+  .links, .cta { display: none; }
+  .burger { display: flex; }
+  .mobile { display: block; }
+}

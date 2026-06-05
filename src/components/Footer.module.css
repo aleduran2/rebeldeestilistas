@@ -1,0 +1,18 @@
+.footer { background:var(--black-2);border-top:1px solid var(--border);padding-block:3rem 1.5rem; }
+.top { display:grid;grid-template-columns:2fr 1fr 1fr;gap:3rem;padding-bottom:2rem;border-bottom:1px solid var(--border);margin-bottom:1.5rem; }
+.logo { display:flex;align-items:baseline;gap:0;margin-bottom:.3rem; }
+.logoR { font-family:var(--font-display);font-size:1.5rem;font-weight:700;color:var(--gold); }
+.logoRest { font-family:var(--font-display);font-size:1.2rem;font-weight:600;color:var(--white);letter-spacing:.15em; }
+.logoSub { font-size:.55rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gray-600);margin-bottom:.75rem; }
+.brandDesc { font-size:.82rem;color:var(--gray-600);line-height:1.65;font-weight:300; }
+.colTitle { font-size:.65rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--gray-600);margin-bottom:.9rem; }
+.links { display:flex;flex-direction:column;gap:.5rem;list-style:none; }
+.link { font-size:.82rem;color:var(--gray-600);font-weight:300;transition:color var(--dur) var(--ease); }
+.link:hover { color:var(--gold); }
+.bottom { display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem; }
+.copy { font-size:.72rem;color:var(--gray-800); }
+.social { display:flex;gap:1.2rem; }
+.socialLink { font-size:.72rem;color:var(--gray-800);transition:color var(--dur) var(--ease); }
+.socialLink:hover { color:var(--gold); }
+@media (max-width:768px) { .top { grid-template-columns:1fr 1fr; } .brand { grid-column:1/-1; } }
+@media (max-width:480px) { .top { grid-template-columns:1fr; } }

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rebeldeestilistas.com.ar/sitemap.xml

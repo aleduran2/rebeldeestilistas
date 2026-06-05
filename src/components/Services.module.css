@@ -1,0 +1,43 @@
+.hdr { max-width: 600px; margin-bottom: 3.5rem; }
+.eye { font-size:.72rem;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:.75rem; }
+.title { font-family:var(--font-display);font-size:clamp(2.2rem,4vw,3.5rem);font-weight:300;letter-spacing:-.02em;line-height:1.05;margin-bottom:1rem; }
+.title em { font-style:italic;color:var(--gold); }
+.desc { font-size:.95rem;color:var(--gray-400);line-height:1.75;font-weight:300;max-width:50ch; }
+
+.services { background:var(--black-2); }
+
+.grid {
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1px;
+  background:var(--border);border:1px solid var(--border);
+  margin-bottom:2rem;
+}
+.card { background:var(--black-2);padding:2rem 1.75rem;transition:background var(--dur) var(--ease); }
+.card:hover { background:var(--black-3); }
+.cardIcon { font-size:1.5rem;display:block;margin-bottom:1rem; }
+.cardTitle { font-family:var(--font-display);font-size:1.25rem;font-weight:600;color:var(--white);margin-bottom:.6rem;letter-spacing:-.01em; }
+.cardDesc { font-size:.875rem;color:var(--gray-600);line-height:1.65;font-weight:300; }
+
+.priceCta {
+  display:flex;align-items:center;justify-content:space-between;gap:2rem;
+  background:var(--gold-bg);border:1px solid rgba(201,168,76,.25);
+  padding:1.75rem 2rem;flex-wrap:wrap;
+}
+.priceCtaTitle {
+  font-family:var(--font-display);font-size:1.2rem;font-weight:600;
+  color:var(--white);margin-bottom:.4rem;
+}
+.priceCtaDesc {
+  font-size:.875rem;color:rgba(255,255,255,.5);font-weight:300;line-height:1.6;max-width:52ch;
+}
+.priceCtaBtn {
+  flex-shrink:0;
+  display:inline-flex;align-items:center;
+  font-size:.78rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;
+  background:var(--gold);color:var(--black);
+  padding:.85rem 1.75rem;white-space:nowrap;
+  transition:background var(--dur) var(--ease),transform var(--dur) var(--ease);
+}
+.priceCtaBtn:hover { background:var(--gold-lt);transform:translateY(-1px); }
+
+@media (max-width:860px) { .grid { grid-template-columns:repeat(2,1fr); } .priceCta { flex-direction:column;align-items:flex-start; } }
+@media (max-width:560px) { .grid { grid-template-columns:1fr; } }
